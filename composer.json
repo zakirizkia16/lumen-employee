@@ -1,0 +1,20 @@
+{
+  "name": "student/lumen-employee",
+  "description": "Employee CRUD REST API practicum",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "laravel/lumen-framework": "^11.2",
+    "guzzlehttp/guzzle": "^7.8"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
